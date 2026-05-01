@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Excellence | Odontología Premium</title>
+    <meta name="description" content="Clínica dental premium con los mejores especialistas y tecnología de vanguardia">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="tooth-icon">
+                <i class="fas fa-tooth"></i>
+            </div>
+            <div class="preloader-text">Dental Excellence</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-tooth"></i>
+                <span>Dental<span class="logo-accent">Excellence</span></span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#proceso" class="nav-link">Tu Proceso</a></li>
+                <li><a href="#resultados" class="nav-link">Resultados</a></li>
+                <li><a href="#testimonios" class="nav-link">Clientes</a></li>
+                <li><a href="#equipo" class="nav-link">Equipo</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            
+            <a href="https://wa.me/5212345678900?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Dental%20Excellence" 
+               class="btn btn-primary btn-nav" target="_blank">
+                <i class="fab fa-whatsapp"></i> Agendar Cita
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-grid">
+                <!-- LADO IZQUIERDO: Tu contenido actual -->
+                <div class="hero-content">
+                    <div class="hero-badge" data-aos="fade-up">
+                        <i class="fas fa-star"></i> Clínica Dental Premium #1
+                    </div>
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                        Tu sonrisa perfecta<br>
+                        <span class="text-gradient">comienza aquí</span>
+                    </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        Tecnología de vanguardia, especialistas certificados internacionalmente 
+                        y un seguimiento personalizado de cada procedimiento. Más de 5,000 sonrisas transformadas.
+                    </p>
+                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                        <a href="#contacto" class="btn btn-primary btn-lg">
+                            <span>Consulta Gratis</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#proceso" class="btn btn-outline btn-lg">
+                            <i class="fas fa-play-circle"></i>
+                            Ver Proceso
+                        </a>
+                    </div>
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="5000">0</div>
+                            <div class="stat-label">Sonrisas Transformadas</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Años de Experiencia</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="98">0</div>
+                            <div class="stat-label">% Satisfacción</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LADO DERECHO: Elementos visuales flotantes -->
+                <div class="hero-visual" data-aos="fade-left" data-aos-delay="300">
+                    <!-- Círculo principal con sonrisa -->
+                    <div class="visual-main">
+                        <div class="visual-circle">
+                            <i class="fas fa-smile-beam"></i>
+                        </div>
+                        <div class="visual-ring ring-1"></div>
+                        <div class="visual-ring ring-2"></div>
+                    </div>
+
+                    <!-- Tarjeta flotante: Rating -->
+                    <div class="float-card card-rating">
+                        <div class="card-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="card-text">
+                            <strong>4.9/5</strong>
+                            <span>500+ Reviews</span>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta flotante: Certificación -->
+                    <div class="float-card card-cert">
+                        <div class="card-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="card-text">
+                            <strong>ISO 9001</strong>
+                            <span>Certificados</span>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta flotante: Doctores -->
+                    <div class="float-card card-docs">
+                        <div class="docs-avatars">
+                            <div class="d-avatar">EV</div>
+                            <div class="d-avatar">RS</div>
+                            <div class="d-avatar">CR</div>
+                            <div class="d-avatar more">+5</div>
+                        </div>
+                        <div class="card-text">
+                            <strong>Especialistas</strong>
+                            <span>Certificados internacionalmente</span>
+                        </div>
+                    </div>
+
+                    <!-- Partículas decorativas -->
+                    <div class="particle p-1"><i class="fas fa-tooth"></i></div>
+                    <div class="particle p-2"><i class="fas fa-heart"></i></div>
+                    <div class="particle p-3"><i class="fas fa-plus"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#servicios">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestros Servicios</span>
+                <h2 class="section-title">Tratamientos de <span class="text-gradient">Excelencia</span></h2>
+                <p class="section-desc">Cada procedimiento es realizado con tecnología de última generación y materiales premium.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-teeth"></i>
+                    </div>
+                    <h3>Diseño de Sonrisa</h3>
+                    <p>Carillas de porcelana E-max y composite de alta estética personalizadas para tu rostro.</p>
+                    <a href="#contacto" class="service-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-x-ray"></i>
+                    </div>
+                    <h3>Implantes Dentales</h3>
+                    <p>Implantes de titanio grado médico con garantía de por vida y tasa de éxito del 99%.</p>
+                    <a href="#contacto" class="service-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-teeth-open"></i>
+                    </div>
+                    <h3>Ortodoncia Invisible</h3>
+                    <p>Alineadores transparentes Invisalign y tratamientos acelerados con tecnología 3D.</p>
+                    <a href="#contacto" class="service-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3>Blanqueamiento</h3>
+                    <p>Sistemas LED profesionales con resultados inmediatos y sin sensibilidad.</p>
+                    <a href="#contacto" class="service-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-medical"></i>
+                    </div>
+                    <h3>Endodoncia Microscópica</h3>
+                    <p>Tratamientos de conducto con microscopio quirúrgico y técnicas mínimamente invasivas.</p>
+                    <a href="#contacto" class="service-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Odontopediatría</h3>
+                    <p>Atención especializada para niños con enfoque en prevención y experiencia positiva.</p>
+                    <a href="#contacto" class="service-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section class="section process" id="proceso">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tu Experiencia</span>
+                <h2 class="section-title">Seguimiento de tu <span class="text-gradient">Procedimiento</span></h2>
+                <p class="section-desc">Cada paso de tu tratamiento es monitoreado para garantizar resultados excepcionales.</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot">
+                        <span>01</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3>Evaluación Digital</h3>
+                        <p>Escaneo intraoral 3D, radiografías digitales y fotografía clínica profesional. Análisis completo de tu sonrisa.</p>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-clock"></i> 45 min</span>
+                            <span><i class="fas fa-check-circle"></i> Sin dolor</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot">
+                        <span>02</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-laptop-medical"></i>
+                        </div>
+                        <h3>Plan Personalizado</h3>
+                        <p>Diseño digital de sonrisa (DSD) con simulación 3D de resultados. Presentación detallada de tu tratamiento.</p>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-clock"></i> 30 min</span>
+                            <span><i class="fas fa-file-alt"></i> Presupuesto</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot">
+                        <span>03</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-procedures"></i>
+                        </div>
+                        <h3>Procedimiento</h3>
+                        <p>Ejecución con tecnología de punta, sedación consciente disponible y monitoreo continuo de tu comfort.</p>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-shield-alt"></i> Esterilidad total</span>
+                            <span><i class="fas fa-user-md"></i> Especialista</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot">
+                        <span>04</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Seguimiento Premium</h3>
+                        <p>Revisiones programadas, app de monitoreo, línea directa 24/7 y garantía extendida en todos los tratamientos.</p>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-mobile-alt"></i> App incluida</span>
+                            <span><i class="fas fa-infinity"></i> Garantía</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados / Before-After -->
+    <section class="section results" id="resultados">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Resultados Reales</span>
+                <h2 class="section-title">Transformaciones que <span class="text-gradient">Inspiran</span></h2>
+            </div>
+            
+            <div class="results-grid">
+                <div class="result-card" data-aos="zoom-in">
+                    <div class="result-image">
+                        <div class="before-after">
+                            <div class="before">
+                                <span class="label">Antes</span>
+                                <div class="placeholder-img" style="background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                            <div class="after">
+                                <span class="label">Después</span>
+                                <div class="placeholder-img" style="background: linear-gradient(135deg, #00b4d8 0%, #90e0ef 100%);">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result-info">
+                        <h4>Diseño de Sonrisa Completo</h4>
+                        <p>Carillas E-max + Blanqueamiento</p>
+                        <div class="result-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="result-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="result-image">
+                        <div class="before-after">
+                            <div class="before">
+                                <span class="label">Antes</span>
+                                <div class="placeholder-img" style="background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                            <div class="after">
+                                <span class="label">Después</span>
+                                <div class="placeholder-img" style="background: linear-gradient(135deg, #00b4d8 0%, #90e0ef 100%);">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result-info">
+                        <h4>Implantes + Corona</h4>
+                        <p>Rehabilitación total superior</p>
+                        <div class="result-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="result-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="result-image">
+                        <div class="before-after">
+                            <div class="before">
+                                <span class="label">Antes</span>
+                                <div class="placeholder-img" style="background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                            <div class="after">
+                                <span class="label">Después</span>
+                                <div class="placeholder-img" style="background: linear-gradient(135deg, #00b4d8 0%, #90e0ef 100%);">
+                                    <i class="fas fa-image"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result-info">
+                        <h4>Ortodoncia Invisible</h4>
+                        <p>12 meses de tratamiento</p>
+                        <div class="result-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="section testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Clientes Satisfechos</span>
+                <h2 class="section-title">Lo que dicen <span class="text-gradient">nuestros pacientes</span></h2>
+            </div>
+            
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"El seguimiento de mi tratamiento fue impecable. Me enviaban recordatorios, fotos de mi progreso y siempre estuvieron disponibles. Mi sonrisa nunca se vio mejor."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MR</div>
+                            <div class="author-info">
+                                <h4>María Rodríguez</h4>
+                                <span>Diseño de Sonrisa</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Tenía miedo al dentista toda mi vida. Aquí cambiaron eso. La sedación, la tecnología y sobre todo el trato humano hicieron que mi experiencia fuera extraordinaria."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">CG</div>
+                            <div class="author-info">
+                                <h4>Carlos Gómez</h4>
+                                <span>Implantes Dentales</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Llevé a mis dos hijos y la atención pediátrica es de otro nivel. Los niños salen felices y sin miedo. El seguimiento post-tratamiento es excelente."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AL</div>
+                            <div class="author-info">
+                                <h4>Ana López</h4>
+                                <span>Odontopediatría</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Mi ortodoncia invisible fue un éxito total. En 10 meses lograron lo que otros dentistas dijeron que tomaría 2 años. La app de seguimiento es genial."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JM</div>
+                            <div class="author-info">
+                                <h4>Javier Martínez</h4>
+                                <span>Ortodoncia Invisible</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials-nav">
+                    <button class="testimonial-btn prev" id="prevTestimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonials-dots" id="testimonialsDots"></div>
+                    <button class="testimonial-btn next" id="nextTestimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipo -->
+    <section class="section team" id="equipo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestro Equipo</span>
+                <h2 class="section-title">Especialistas de <span class="text-gradient">Clase Mundial</span></h2>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-image">
+                        <div class="placeholder-img team-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dra. Elena Vargas</h3>
+                        <span class="team-role">Directora Médica</span>
+                        <p class="team-desc">Especialista en Estética Dental. Harvard Dental School. 15 años de experiencia.</p>
+                        <div class="team-certs">
+                            <span><i class="fas fa-certificate"></i> Invisalign Diamond</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <div class="placeholder-img team-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dr. Ricardo Soto</h3>
+                        <span class="team-role">Implantología</span>
+                        <p class="team-desc">Cirujano Oral e Implantólogo. Certificación internacional en carga inmediata.</p>
+                        <div class="team-certs">
+                            <span><i class="fas fa-certificate"></i> ICOI Fellow</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-image">
+                        <div class="placeholder-img team-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dra. Camila Ruiz</h3>
+                        <span class="team-role">Ortodoncia</span>
+                        <p class="team-desc">Especialista en Ortodoncia invisible y acelerada. Speaker internacional Invisalign.</p>
+                        <div class="team-certs">
+                            <span><i class="fas fa-certificate"></i> Invisalign Faculty</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-image">
+                        <div class="placeholder-img team-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Dr. Andrés Mendoza</h3>
+                        <span class="team-role">Endodoncia</span>
+                        <p class="team-desc">Microendodoncista. Especialista en retratamientos y casos complejos con microscopio.</p>
+                        <div class="team-certs">
+                            <span><i class="fas fa-certificate"></i> AAE Member</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>¿Lista para tu nueva sonrisa?</h2>
+                <p>Agenda tu consulta de evaluación gratuita y recibe un diagnóstico digital completo sin costo.</p>
+                <a href="https://wa.me/5212345678900?text=Hola%2C%20quiero%20mi%20consulta%20de%20evaluaci%C3%B3n%20gratuita" 
+                   class="btn btn-white btn-lg" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Agendar por WhatsApp
+                </a>
+                <div class="cta-features">
+                    <span><i class="fas fa-check"></i> Evaluación gratuita</span>
+                    <span><i class="fas fa-check"></i> Sin compromiso</span>
+                    <span><i class="fas fa-check"></i> Resultados inmediatos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="section-header" style="text-align: left; margin-bottom: 3rem;">
+                        <span class="section-tag">Contacto</span>
+                        <h2 class="section-title" style="font-size: 3.2rem;">Visítanos</h2>
+                        <p class="section-desc" style="margin: 0;">Estamos listos para atenderte con la excelencia que mereces.</p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Ubicación Premium</h4>
+                                <p>Av. Paseo de la Reforma 505, Piso 15<br>Col. Cuauhtémoc, Ciudad de México</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+52 (55) 1234-5678<br>Lunes a Sábado: 9:00 - 20:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>hola@dentalexcellence.mx<br>urgencias@dentalexcellence.mx</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>WhatsApp Directo</h4>
+                                <p>+57 1 234 567 8900<br>Respuesta en menos de 5 min</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Agenda tu cita</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nombre">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" required placeholder="+57 55 1234 5678">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="servicio">Servicio de interés</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="diseno-sonrisa">Diseño de Sonrisa</option>
+                                <option value="implantes">Implantes Dentales</option>
+                                <option value="ortodoncia">Ortodoncia Invisible</option>
+                                <option value="blanqueamiento">Blanqueamiento</option>
+                                <option value="endodoncia">Endodoncia</option>
+                                <option value="odontopediatria">Odontopediatría</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje (opcional)</label>
+                            <textarea id="mensaje" name="mensaje" rows="3" placeholder="¿Algún detalle adicional?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Solicitar Cita</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <p class="form-note">
+                            <i class="fas fa-shield-alt"></i> Tu información está protegida. No compartimos tus datos.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-tooth"></i>
+                        <span>Dental<span class="logo-accent">Excellence</span></span>
+                    </a>
+                    <p>Transformando sonrisas y vidas con excelencia, tecnología y un trato humano excepcional desde 2009.</p>
+                    <div class="footer-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Certificación ISO 9001:2015</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Diseño de Sonrisa</a></li>
+                        <li><a href="#servicios">Implantes Dentales</a></li>
+                        <li><a href="#servicios">Ortodoncia Invisible</a></li>
+                        <li><a href="#servicios">Blanqueamiento</a></li>
+                        <li><a href="#servicios">Endodoncia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Compañía</h4>
+                    <ul>
+                        <li><a href="#equipo">Nuestro Equipo</a></li>
+                        <li><a href="#proceso">Proceso</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#">Blog Dental</a></li>
+                        <li><a href="#">Trabaja con nosotros</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Aviso de Privacidad</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Cancelación</a></li>
+                        <li><a href="#">Garantías</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 Dental Excellence. Todos los derechos reservados.</p>
+                <p class="footer-credit">Diseñado con <i class="fas fa-heart"></i> para sonrisas perfectas</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5212345678900?text=Hola%2C%20me%20interesa%20una%20consulta%20en%20Dental%20Excellence" 
+       class="whatsapp-float" target="_blank" id="whatsappFloat" aria-label="WhatsApp">
+        <div class="whatsapp-pulse"></div>
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">¡Escríbenos!</span>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
